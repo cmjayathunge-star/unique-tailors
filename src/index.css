@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    margin: 0;
+    background: #0d0d0d;
+  }
+
+  /* Tailwind v4 no longer adds a pointer cursor to buttons */
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}
